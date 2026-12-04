@@ -1,0 +1,19 @@
+                                                   The Jenner System                17:59 Friday, December 4, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                           Record_Status    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           Approved                3       75.00             3        75.00
+                           In_Review               1       25.00             4       100.00
+
+                                                   The Jenner System                17:59 Friday, December 4, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                           Record_Status    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           Approved                3       75.00             3        75.00
+                           In_Review               1       25.00             4       100.00

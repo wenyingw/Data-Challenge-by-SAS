@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ex2_eu_occ_dates",
+  "source_file": "Data Challenge by SAS.sas",
+  "source_blob_sha": "cf5ba5344424532a2b35cbf8b6e249c8009eb6e2",
+  "source_commit": "8532546ac6743219ec034a1a74dc94fe4c80b9a8",
+  "notes": "Exercise 2: SUBSTR/MDY report date and COMMA formats; mock eu_occ rows; added PROC PRINT to show result"
+}

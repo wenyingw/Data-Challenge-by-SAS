@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T18:01:04.188060Z",
+  "_captured_run_id": "r_65d75ddd6462464aba244d6f4187f2da",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AIRBNB_MOD has 6 observations and 8 variables.",
+    "NOTE: There were 5 observations read from the data set PRACTICE.AIRBNB_MOD.",
+    "NOTE: The data set WORK.AIRBNB_CITY has 5 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T18:01:04.187030Z",
+  "_captured_run_id": "r_a414598124e8456a919bb333afb91d51",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EU_OCC has 3 observations and 5 variables.",
+    "NOTE: There were 3 observations read from the data set DATA_SAS.EU_OCC.",
+    "NOTE: The data set WORK.EU_OCC_TOTAL has 3 observations and 6 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

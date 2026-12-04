@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T18:01:04.186489Z",
+  "_captured_run_id": "r_ba5c4c124b2b461aa2757a09e1e4a39f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NP_SPECIES has 9 observations and 5 variables.",
+    "NOTE: There were 4 observations read from the data set DATA_SAS.NP_SPECIES.",
+    "NOTE: The data set WORK.MAMMAL has 4 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

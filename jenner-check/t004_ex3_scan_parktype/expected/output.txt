@@ -1,0 +1,9 @@
+                                                   The Jenner System                17:59 Friday, December 4, 2026     1
+
+                            Obs    Reg    Type    ParkName                         ParkType
+
+                             1     PW      NP     Acadia National Park             Park
+                             2     PW      NP     Big Bend National Park           Park
+                             3     PW      NM     Cabrillo National Monument       Monument
+                             4     PW      PR     Big Cypress National Preserve    Preserve
+

@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock stand-in for data_sas.eu_occ */
+5          data eu_occ;
+6          	input Country :$10. YearMon :$7. Hotel ShortStay Camp;
+7          	datalines;
+11         ;
+12         run;
+NOTE: DATA WORK.EU_OCC
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.EU_OCC has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13
+14         libname data_sas (work);
+NOTE: Library DATA_SAS uses 1 concatenated paths.
+15
+16         data work.eu_occ_total;
+17             set data_sas.eu_occ;
+18             Year=substr(YearMon,1,4);
+19             Month=substr(YearMon,6,2);
+20             ReportDate=mdy(Month,1,Year);
+21             Total=Hotel + ShortStay + Camp;
+22             format Hotel ShortStay Camp Total COMMA10.;
+23             format ReportDate Date9.;
+24             Keep Country Hotel ShortStay Camp ReportDate Total;
+25         run;
+NOTE: DATA WORK.EU_OCC_TOTAL
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      20:20   20:28
+
+NOTE: There were 3 observations read from the data set DATA_SAS.EU_OCC.
+NOTE: The data set WORK.EU_OCC_TOTAL has 3 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27         proc print data=work.eu_occ_total;
+28         run;
+NOTE: PROC PRINT data=WORK.EU_OCC_TOTAL
+
+
+NOTE: There were 3 observations read from the data set WORK.EU_OCC_TOTAL.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

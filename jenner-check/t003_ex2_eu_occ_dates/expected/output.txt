@@ -1,0 +1,9 @@
+                                                   The Jenner System                17:59 Friday, December 4, 2026     1
+
+                                                                                 Report
+                  Obs    Country         Hotel     ShortStay          Camp         Date         Total
+
+                   1     Austria     1,200,000       300,000       150,000    01SEP2017     1,650,000
+                   2     Austria     1,100,000       250,000        90,000    01OCT2017     1,440,000
+                   3     Belgium       800,000       120,000        60,000    01SEP2017       980,000
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-04T18:01:04.187572Z",
+  "_captured_run_id": "r_20f9007b1eed4212a760bb547e582e60",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.NP_SUMMARY has 4 observations and 3 variables.",
+    "NOTE: There were 4 observations read from the data set DATA_SAS.NP_SUMMARY.",
+    "NOTE: The data set WORK.NP_SUMMARY2 has 4 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

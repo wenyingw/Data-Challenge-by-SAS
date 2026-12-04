@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock stand-in for data_sas.np_species */
+5          data np_species;
+6          	input Category :$10. Record_Status :$12. Abundance :$8. Seasonality :$8. Conservation_Status :$8.;
+7          	datalines;
+17         ;
+18         run;
+NOTE: DATA WORK.NP_SPECIES
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: The data set WORK.NP_SPECIES has 9 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19
+20         libname data_sas (work);
+NOTE: Library DATA_SAS uses 1 concatenated paths.
+21
+22         data work.Mammal;
+23             set data_sas.np_species;
+24             where Category="Mammal";
+25             drop Abundance Seasonality Conservation_Status;
+26         run;
+NOTE: DATA WORK.MAMMAL
+
+
+NOTE: There were 4 observations read from the data set DATA_SAS.NP_SPECIES.
+      WHERE Category='Mammal';
+NOTE: The data set WORK.MAMMAL has 4 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27
+28         proc freq data=work.Mammal;
+29         	tables Record_Status;
+30         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+31
+32         %let Type = Amphibian;
+33
+34         data &Type;
+35             set data_sas.np_species;
+36             where Category="&Type";
+37             drop Abundance Seasonality Conservation_Status;
+38         run;
+NOTE: DATA WORK.AMPHIBIAN
+
+
+NOTE: There were 4 observations read from the data set DATA_SAS.NP_SPECIES.
+      WHERE Category='Amphibian';
+NOTE: The data set WORK.AMPHIBIAN has 4 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39
+40         proc freq data = &Type;
+41         	tables Record_Status;
+42         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

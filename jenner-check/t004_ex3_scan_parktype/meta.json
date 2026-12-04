@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_ex3_scan_parktype",
+  "source_file": "Data Challenge by SAS.sas",
+  "source_blob_sha": "cf5ba5344424532a2b35cbf8b6e249c8009eb6e2",
+  "source_commit": "8532546ac6743219ec034a1a74dc94fe4c80b9a8",
+  "notes": "Exercise 3: SCAN with negative count for ParkType; mock np_summary rows; added PROC PRINT"
+}
